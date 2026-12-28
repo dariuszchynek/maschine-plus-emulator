@@ -1,0 +1,18 @@
+Maschine+ emulator
+
+The panel is rendered programmatically. Physical geometry was measured against the
+Maschine+ top-panel overview in the manufacturer's documentation. Protocol fields
+were checked against NativeOS MAS 2.4.0 developer material and local measurements.
+No manufacturer photograph, manual illustration, logo artwork or system binary is
+part of this source distribution.
+
+Reference material
+https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/maschine--overview
+https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/the-maschine-plus-system
+https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/maschine-plus-lab
+
+The optional source under vm/qemu is licensed separately under GPL-2.0-only.
+See vm/qemu/COPYING. Consult QEMU's own notices and source distribution terms
+before distributing a modified QEMU binary.
+
+No right to use third-party marks or distribute third-party images is granted.

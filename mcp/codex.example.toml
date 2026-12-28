@@ -1,0 +1,3 @@
+[mcp_servers.maschine_plus_emulator]
+command = "/usr/bin/python3"
+args = ["/absolute/path/to/maschine-plus-emulator/mcp/server.py"]
