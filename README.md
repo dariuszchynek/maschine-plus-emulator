@@ -4,7 +4,7 @@ An independent, open-source emulator for developing and testing **Maschine+ syst
 
 The C++ panel models 84 interactive areas, 103 LED addresses and two 480 × 272 LCDs. A custom QEMU device connects it to an offline Linux guest. Audio and MIDI are available for diagnostics.
 
-![Maschine+ emulator showing the control monitor, pad pressure and LED states](docs/panel.png)
+![Maschine+ emulator on macOS with the native AppKit panel and both diagnostic displays](docs/panel-macos.png)
 
 ## Choose a workflow
 
